@@ -10,9 +10,11 @@ A curated list of awesome [Cloudflare Containers](https://containers.cloudflare.
 
 ## Projects build with Cloudflare Containers
 
+- [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
 - [Cloudflare DuckLake](https://github.com/tobilg/cloudflare-ducklake): Running [DuckLake](https://ducklake.select/) on top of [DuckDB](https://duckdb.org) behind a Hono-based API
 - [Cloudflare DuckDB](https://github.com/tobilg/cloudflare-ducklake): Running [DuckDB](https://duckdb.org) behind a Hono-based API
 - [Claude Code on Cloudflare](https://github.com/ghostwriternr/claude-code-containers): An environment for Claude Code to process GitHub issues
+- [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline with visual dashboard, one-click install, and auto-update.
 - [wifski](https://github.com/megaconfidence/wifski/): Create high-quality GIFs from your videos on the web
 - [Sandboxing Day Containers](https://github.com/craigsdennis/sandboxing-day-containers): Use Cloudflare Containers to execute sandboxed code
 
