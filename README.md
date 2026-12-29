@@ -15,6 +15,7 @@ A curated list of awesome [Cloudflare Containers](https://containers.cloudflare.
 - [Claude Code on Cloudflare](https://github.com/ghostwriternr/claude-code-containers): An environment for Claude Code to process GitHub issues
 - [wifski](https://github.com/megaconfidence/wifski/): Create high-quality GIFs from your videos on the web
 - [Sandboxing Day Containers](https://github.com/craigsdennis/sandboxing-day-containers): Use Cloudflare Containers to execute sandboxed code
+- [SuperCI](https://github.com/supercorp-ai/superci): Run GitHub Actions and GitLab CI jobs in Cloudflare Containers, with a Cloudflare Worker coordinating jobs
 
 ## Resources
 
